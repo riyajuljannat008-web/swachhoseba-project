@@ -1,0 +1,638 @@
+  /* বডি স্টাইল */
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('background.jpg') no-repeat center center fixed;
+      /* ব্যাকগ্রাউন্ড ছবি */
+      background-size: cover;
+  }
+
+  /* হেডার স্টাইল */
+  header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      height: 70px;
+      /* header এর height নির্দিষ্ট করো */
+
+      background-color: #c4d4c6;
+      border-bottom: 2px solid #c81c1c;
+      display: flex;
+      align-items: center;
+      /* justify-content: space-around; */
+      padding: 10px 20px;
+  }
+
+
+  /* ন্যাভিগেশন বাটনের স্টাইল */
+  .nav-item {
+      margin: 0 8px;
+  }
+
+  /* লোগো */
+  .logo {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 0 10px;
+  }
+
+  /* সার্চ বক্স */
+  .search-box {
+      position: relative;
+      /* আইকনের জন্য relative দরকার */
+      margin: 0 10px;
+  }
+
+  .search-box input {
+      padding: 5px 30px 5px 10px;
+      /* ডানদিকে extra space আইকনের জন্য */
+      width: 450px;
+  }
+
+  .search-box i {
+      position: absolute;
+      right: 8px;
+      /* ইনপুট বক্সের ডান পাশে আইকন */
+      top: 50%;
+      transform: translateY(-50%);
+      color: #555;
+      cursor: pointer;
+  }
+
+  /* বাটন স্টাইল */
+  .btn {
+      padding: 5px 10px;
+      margin: 8px;
+      background: #ffffff;
+      /* সাদা ব্যাকগ্রাউন্ড */
+      color: #e6007e;
+      /* টেক্সট পিঙ্ক */
+      border: 2px solid #e6007e;
+      /* পিঙ্ক বর্ডার */
+      border-radius: 6px;
+      /* হালকা গোলাকার */
+      cursor: pointer;
+      font-weight: bold;
+  }
+
+  /* hover effect */
+  .btn:hover {
+      background: #e6007e;
+      /* মাউস নিলে পিঙ্ক ব্যাকগ্রাউন্ড */
+      color: #ffffff;
+      /* টেক্সট সাদা হবে */
+  }
+
+  /* মেইন সেকশন */
+  main {
+      height: calc(100vh - 70px);
+      /* হেডার বাদ দিয়ে height */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px black;
+      /* টেক্সট স্পষ্ট করার জন্য শ্যাডো */
+  }
+
+  /* গ্রুপিং: বাম পাশে All Services, Logo, Location */
+  .left-group {
+      display: flex;
+      align-items: center;
+  }
+
+  /* গ্রুপিং: ডান পাশে Search, Swachho Pay, Login, Cart */
+  .right-group {
+      display: flex;
+      align-items: center;
+  }
+
+  .background {
+      background-image: url("images/banner.png");
+      /* file path */
+      background-size: cover;
+      /* pura area fill korbe */
+      background-position: center;
+      /* majhkhan theke adjust */
+      height: 100%;
+      /* pura screen er height */
+      width: 100%;
+      color: white;
+      /* text dekhte valo hobe */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+  }
+
+  /* Category style */
+  .service-btn {
+      display: flex;
+      /* টেক্সট মাঝখানে আনার জন্য */
+      align-items: center;
+      /* vertically center */
+      justify-content: center;
+      /* horizontally center */
+      background-color: #e6007e;
+      /* পিঙ্ক রঙ */
+      color: #fff;
+      /* লেখা সাদা */
+      font-size: 24px;
+      /* লেখা বড় */
+      font-weight: 800;
+      /* bold */
+      padding: 20px 60px;
+      /* উপরে-নিচে আর পাশে স্পেস */
+      border-radius: 10px;
+      /* কোণ গোল */
+      width: 400px;
+      /* বাটনের প্রস্থ */
+      margin: 20px auto;
+      margin-top: 100px;
+      /* মাঝখানে বসবে */
+      text-align: center;
+      /* সেন্টার টেক্সট */
+  }
+
+  /* Product / Categories Grid */
+  .product-grid {
+      max-width: 1200px;
+      margin: 28px auto;
+      padding: 0 16px;
+  }
+
+  .product-grid h1 {
+      margin: 0 0 14px 0;
+      font-size: 22px;
+      font-weight: 800;
+      text-align: center;
+  }
+
+  .product-grid .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      background-color: #c4d4c6;
+      padding: 20px;
+      border-radius: 10px;
+  }
+
+  .product-grid .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: #fff;
+      border: 2px solid rgb(247, 58, 90);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform .15s ease, box-shadow .15s ease;
+  }
+
+  .product-grid .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px #765757;
+  }
+
+  .product-grid .card img {
+      width: 100%;
+      height: 280px;
+      /* ফিক্সড হাইট */
+      object-fit: cover;
+      /* ছবি ক্রপ হয়ে সুন্দরভাবে ফিট হবে */
+      display: block;
+  }
+
+  .product-grid .card .meta {
+      padding: 10px 12px 10px 12px;
+      background-color: #0482af;
+      text-align: center;
+      color: #ffffff;
+
+
+  }
+
+  .product-grid .card h3 {
+      font-size: 16px;
+      margin: 0px;
+      font-weight: 700;
+  }
+
+  /* logo */
+  .logo-img {
+      height: 100%;
+      width: 100%;
+      display: block;
+      /* height বদলালে সাইজ বদলাবে */
+      border-radius: 50px;
+  }
+
+  /* height বদলালে সাইজ বদলাবে */
+
+
+  /* heroslider */
+
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+  }
+
+  .slider {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      /* স্লাইডার উচ্চতা */
+      overflow: hidden;
+      background: #000;
+      margin-top: 130px;
+      /* header এর সমান ফাঁকা জায়গা */
+  }
+
+  .slides {
+      position: relative;
+      width: 100%;
+      height: 100%;
+  }
+
+  .slides img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+  }
+
+  .slides img.active {
+      opacity: 1;
+  }
+
+  /* নেভিগেশন বাটন */
+  .nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: #fff;
+      border: none;
+      font-size: 24px;
+      padding: 10px;
+      cursor: pointer;
+      border-radius: 50%;
+      z-index: 2;
+  }
+
+  .nav.prev {
+      left: 20px;
+  }
+
+  .nav.next {
+      right: 20px;
+  }
+
+  /* ডট ইন্ডিকেটর */
+  .dots {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+      z-index: 2;
+  }
+
+  .dots button {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: none;
+      background: #ccc;
+      cursor: pointer;
+  }
+
+  .dots button.active {
+      background: #e6007e;
+  }
+
+
+  /* 2 saction */
+
+  .safety-section {
+      display: flex;
+      align-items: stretch;
+      /* দুই পাশের height সমান */
+      justify-content: space-between;
+      /* মাঝের gap সমান */
+      gap: 30px;
+      background: #c4d4c6;
+      padding: 30px;
+  }
+
+  .safety-left,
+  .safety-right {
+      flex: 1;
+      /* দুই পাশ সমান ভাগ */
+      display: flex;
+      flex-direction: column;
+  }
+
+  .safety-left h2 {
+      margin-bottom: 20px;
+  }
+
+  .features {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+      /* পুরো height use করবে */
+      justify-content: space-between;
+      /* প্রথম বক্স উপরে, শেষ বক্স নিচে */
+
+  }
+
+  .feature {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+      padding: 14px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px #95e3ba;
+      border: 2px solid #e9d5e0;
+  }
+
+  .feature:hover {
+      /* transform: translateY(-3px); */
+  }
+
+  .safety-right video {
+      width: 100%;
+      height: 100%;
+      /* height fill করে সমান করবে */
+      object-fit: cover;
+      border-radius: 12px;
+  }
+
+  .fas {
+      color: #ff2a9f;
+  }
+
+
+  /* vedio */
+
+  .safety-video {
+      width: 100%;
+      height: 300px;
+      /* চাইলে height বদলাতে পারো */
+      border-radius: 12px;
+      object-fit: cover;
+      /* ভিডিও ফ্রেমে সুন্দরভাবে ফিট হবে */
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  /* 3 section */
+
+  .stats-section {
+      background: #a9adb2;
+      padding: 40px 20px;
+  }
+
+  .stats-container {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      /* ছোট স্ক্রিনে নিচে নামবে */
+  }
+
+  .stat-box {
+      text-align: center;
+      flex: 1 1 200px;
+  }
+
+  .stat-box h2 {
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      color: #111;
+  }
+
+  .stat-box p {
+      margin: 0;
+      font-size: 16px;
+      color: #555;
+  }
+
+  /* Divider line */
+  .divider {
+      width: 2px;
+      height: 50px;
+      background: #ddd;
+  }
+
+  @media (max-width: 768px) {
+      .divider {
+          display: none;
+      }
+
+      /* মোবাইলে লাইন হাইড হবে */
+  }
+
+  /* 4 section */
+
+  .how-it-works {
+  padding: 60px 8%;
+  background: #cfc2c2;
+}
+
+/* Title Top */
+.how-title {
+  text-align: left;
+  margin-bottom: 30px;
+}
+.how-title h4 {
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+.how-title h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0;
+  color: #111;
+}
+
+/* Content Layout */
+.how-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* Left Image */
+.how-left {
+  flex: 1;
+}
+.image-placeholder {
+  width: 100%;
+  max-width: 450px;
+  height: 350px;
+  background: #845a5a;   /* Placeholder background */
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+.image-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right Steps */
+.how-right {
+  flex: 1;
+}
+.step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+.circle {
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 50%;
+  background: #0ca6a6;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+}
+.step-text h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+.step-text p {
+  margin: 6px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* Responsive */
+@media(max-width: 900px){
+  .how-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .step {
+    justify-content: center;
+    text-align: left;
+  }
+}
+
+/* 5 section */
+
+
+/* ---------- Customer Stories Section ---------- */
+.testimonial-section {
+  padding: 50px 20px;
+  background: #f9fafb;
+  text-align: left;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.testimonial-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.testimonial-text {
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.testimonial-text .quote {
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+.testimonial-text h4 {
+  margin: 0;
+  font-weight: bold;
+  color: #000;
+}
+
+.testimonial-text small {
+  color: #666;
+}
+
+.testimonial-media {
+  flex: 1;
+  position: relative;
+}
+
+.testimonial-media img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  display: block;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.prev { left: -20px; }
+.next { right: -20px; }
+
+.prev:hover, .next:hover {
+  background: #e6007e;
+  color: white;
+}
+
+
+

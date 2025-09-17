@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Swachhoseba.com</title>
+    <!-- Font Awesome CDN (আইকন আনার জন্য) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style/x.css">
+
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <!-- বাম দিক -->
+        <div class="left-group">
+            <div class="nav-item"><button class="btn">All Services</button></div>
+            <div class="logo">
+                <a href="/" aria-label="Swachhoseba Home">
+                    <!-- নিজের ফাইলের পাথ দাও -->
+                    <img src="" alt="Swachhoseba.com" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-item"><button class="btn">Location</button></div>
+        </div>
+
+        <!-- ডান দিক -->
+        <div class="right-group">
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <i class="fa fa-search"></i>
+            </div>
+            <div class="nav-item"><button class="btn">Swachho Pay</button></div>
+            <div class="nav-item"><button class="btn">Login</button></div>
+            <div class="nav-item"><button class="btn">Cart</button></div>
+        </div>
+    </header>
+
+    <!-- Body Section -->
+    <main>
+        <div class="slider" id="heroSlider">
+            <div class="slides" id="slideTrack">
+                <img src="style/images/banner.png" class="active" alt="">
+                <img src="style/images/Eco-Friendly Non-Profit Logo Design.png" alt="">
+                <img src="style/images/Untitled design.png" alt="">
+                <!-- <img src="images/img4.jpg" alt=""> -->
+                <!-- <img src="images/img5.jpg" alt=""> -->
+                <!-- <img src="images/img6.jpg" alt=""> -->
+                <!-- <img src="images/img7.jpg" alt=""> -->
+                <!-- <img src="images/img8.jpg" alt=""> -->
+                <!-- <img src="images/img9.jpg" alt=""> -->
+                <!-- <img src="images/img10.jpg" alt=""> -->
+                <!-- <img src="images/img11.jpg" alt=""> -->
+                <!-- <img src="images/img12.jpg" alt=""> -->
+            </div>
+            <button class="nav prev" onclick="prevSlide()">&#10094;</button>
+            <button class="nav next" onclick="nextSlide()">&#10095;</button>
+            <div class="dots" id="dots"></div>
+        </div>
+
+        <script>
+            const slides = document.querySelectorAll('#slideTrack img');
+            const dotsContainer = document.getElementById('dots');
+            let index = 0;
+
+            // ডট তৈরি
+            slides.forEach((_, i) => {
+                let dot = document.createElement("button");
+                if (i === 0) dot.classList.add("active");
+                dot.addEventListener("click", () => goToSlide(i));
+                dotsContainer.appendChild(dot);
+            });
+            const dots = dotsContainer.children;
+
+            function showSlide(i) {
+                slides.forEach(s => s.classList.remove("active"));
+                [...dots].forEach(d => d.classList.remove("active"));
+                slides[i].classList.add("active");
+                dots[i].classList.add("active");
+            }
+
+            function nextSlide() {
+                index = (index + 1) % slides.length;
+                showSlide(index);
+            }
+            function prevSlide() {
+                index = (index - 1 + slides.length) % slides.length;
+                showSlide(index);
+            }
+            function goToSlide(i) {
+                index = i;
+                showSlide(index);
+            }
+
+            // Auto play প্রতি 2 সেকেন্ডে
+            setInterval(nextSlide, 5000);
+        </script>
+
+    </main>
+    <!-- Products / Categories Grid -->
+    <section class="product-grid" aria-label="Browse categories">
+        <div class="service-btn">OUR SERVICES</div>
+        <div class="grid">
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>AC Repair</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Appliance Repair</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Cleaning Solution</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Beauty & Wellness</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Shifting</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Health & Care</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Men's Care & Salon</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Electronics & Gadgets</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Electric & Plumbing</h3>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Pest Control</h3>
+                </div>
+            </a>
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Pest Control</h3>
+                </div>
+            </a>
+            <a class="card" href="#">
+                <img src="style/images/design.png" alt="" loading="lazy">
+                <div class="meta">
+                    <h3>Pest Control</h3>
+                </div>
+            </a>
+        </div>
+    </section>
+    <div class="service-btn">WY CHOOSE US</div>
+    <section class="safety-section">
+        <div class="safety-left">
+            <h1>Because we care about your safety..</h1>
+            <div class="features">
+                <div class="feature"><i class="fas fa-mask"></i><span>Ensuring Masks</span></div>
+                <div class="feature"><i class="fas fa-pump-soap"></i><span>Sanitising Hands & Equipment</span></div>
+                <div class="feature"><i class="fas fa-hands"></i><span>Ensuring Gloves</span></div>
+                <div class="feature"><i class="fas fa-phone-volume"></i><span>24/7 Support</span></div>
+            </div>
+        </div>
+
+        <div class="safety-right">
+            <!-- এখানে ভিডিও/ছবি বসবে -->
+            <video src="style/vedio/Untitled design.mp4" autoplay muted loop></video>
+        </div>
+    </section>
+
+
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-box">
+                <h2>2000 +</h2>
+                <p>Service Providers</p>
+            </div>
+            <div class="divider"></div>
+            <div class="stat-box">
+                <h2>2000 +</h2>
+                <p>Order Served</p>
+            </div>
+            <div class="divider"></div>
+            <div class="stat-box">
+                <h2>1800 +</h2>
+                <p>5 Star Received</p>
+            </div>
+        </div>
+    </section>
+    <section class="how-it-works">
+        <!-- Title Top -->
+        <div class="how-title">
+            <h4>HOW IT WORKS</h4>
+            <h2>Easiest way to get a service</h2>
+        </div>
+
+        <!-- Content -->
+        <div class="how-content">
+            <!-- Left Side Image -->
+            <div class="how-left">
+                <div class="image-placeholder">
+                    <!-- এখানে নিজের ছবি বসাবে -->
+                    <!-- YouTube Video Embed -->
+                    <!-- YouTube Video Embed -->
+                    <!-- video -->
+                </div>
+            </div>
+
+            <!-- Right Side Steps -->
+            <div class="how-right">
+                <div class="step">
+                    <div class="circle">1</div>
+                    <div class="step-text">
+                        <h3>Select the Service</h3>
+                        <p>Pick the service you are looking for – from the website or the app.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="circle">2</div>
+                    <div class="step-text">
+                        <h3>Pick your schedule</h3>
+                        <p>Pick your convenient date and time to avail the service. Pick the service provider based on
+                            their rating.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="circle">3</div>
+                    <div class="step-text">
+                        <h3>Place Your Order & Relax</h3>
+                        <p>Review and place the order. Now just sit back and relax. We’ll assign the expert service
+                            provider’s schedule for you.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- customer-stories.html -->
+    <section class="testimonial-section">
+        <h4 class="section-subtitle">SOME HAPPY FACES</h4>
+        <h2 class="section-title">Real Happy Customers, Real Stories</h2>
+
+        <div class="testimonial-container">
+            <!-- Left Side (Text) -->
+            <div class="testimonial-text">
+                <p class="quote">
+                    “ Such service platforms are available in other countries. I’ve personally used those when I was
+                    abroad. I’m very pleased that such a portal is available here in Bangladesh as well. Thank you
+                    Swachhoseba.com ”
+                </p>
+                <h4>- Zabeen Yusuf Nur</h4>
+                <small>IT Consultant, Australia</small>
+            </div>
+
+            <!-- Right Side (Photo/Video Placeholder) -->
+            <div class="testimonial-media">
+                <img src="your-image.jpg" alt="Customer Review" />
+                <!-- Slider Controls -->
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const testimonials = [
+            {
+                text: "Such service platforms are available in other countries. I’ve personally used those when I was abroad. I’m very pleased that such a portal is available here in Bangladesh as well. Thank you Swachhoseba.com",
+                author: "Zabeen Yusuf Nur",
+                role: "IT Consultant, Australia",
+                image: "your-image1.jpg"
+            },
+            {
+                text: "Excellent service and very professional staff. It makes life so much easier.",
+                author: "Rahim Uddin",
+                role: "Businessman, Dhaka",
+                image: "your-image2.jpg"
+            },
+            {
+                text: "Quick support and trustworthy workers. Highly recommended!",
+                author: "Sarah Ali",
+                role: "Teacher, Chattogram",
+                image: "your-image3.jpg"
+            }
+        ];
+
+        let index = 0;
+
+        const quoteEl = document.querySelector(".quote");
+        const authorEl = document.querySelector(".testimonial-text h4");
+        const roleEl = document.querySelector(".testimonial-text small");
+        const imgEl = document.querySelector(".testimonial-media img");
+
+        document.querySelector(".prev").onclick = () => {
+            index = (index - 1 + testimonials.length) % testimonials.length;
+            updateTestimonial();
+        };
+
+        document.querySelector(".next").onclick = () => {
+            index = (index + 1) % testimonials.length;
+            updateTestimonial();
+        };
+
+        function updateTestimonial() {
+            quoteEl.textContent = "“ " + testimonials[index].text + " ”";
+            authorEl.textContent = "- " + testimonials[index].author;
+            roleEl.textContent = testimonials[index].role;
+            imgEl.src = testimonials[index].image;
+        }
+    </script>
+
+</body>
+<footer>
+
+</footer>
+
+</html>
