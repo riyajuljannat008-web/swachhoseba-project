@@ -7,6 +7,7 @@
     <!-- Font Awesome CDN (আইকন আনার জন্য) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style/x.css">
+    <link rel="stylesheet" href="style/fotter.css">
 
 </head>
 
@@ -15,13 +16,22 @@
     <header>
         <!-- বাম দিক -->
         <div class="left-group">
-            <div class="nav-item"><button class="btn">All Services</button></div>
+            <!-- All Services button → OUR SERVICES এ smooth scroll -->
+            <div class="nav-item">
+                <button class="btn"
+                    onclick="document.getElementById('our-services').scrollIntoView({behavior:'smooth'})">
+                    All Services
+                </button>
+            </div>
+
+            <!-- Logo -->
             <div class="logo">
                 <a href="/" aria-label="Swachhoseba Home">
-                    <!-- নিজের ফাইলের পাথ দাও -->
-                    <img src="" alt="Swachhoseba.com" class="logo-img">
+                    <img src="style/images/WebsiteLogo.svg" alt="Swachhoseba.com" class="logo-img">
                 </a>
             </div>
+
+            <!-- Location -->
             <div class="nav-item"><button class="btn">Location</button></div>
         </div>
 
@@ -36,6 +46,7 @@
             <div class="nav-item"><button class="btn">Cart</button></div>
         </div>
     </header>
+
 
     <!-- Body Section -->
     <main>
@@ -93,99 +104,95 @@
                 showSlide(index);
             }
 
-            // Auto play প্রতি 2 সেকেন্ডে
+            // Auto play প্রতি 5 সেকেন্ডে
             setInterval(nextSlide, 5000);
         </script>
 
     </main>
     <!-- Products / Categories Grid -->
-    <section class="product-grid" aria-label="Browse categories">
+    <section id="our-services" class="product-grid" aria-label="Browse categories">
         <div class="service-btn">OUR SERVICES</div>
+        <!-- এখানে categories grid -->
         <div class="grid">
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="ac-repair.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>AC Repair</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="appliance-repair.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Appliance Repair</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="cleaning-solution.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Cleaning Solution</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="beauty-wellness.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Beauty & Wellness</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="shifting.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Shifting</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="health-care.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Health & Care</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="mens-care.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Men's Care & Salon</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="electronics.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Electronics & Gadgets</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="electric-plumbing.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Electric & Plumbing</h3>
                 </div>
             </a>
-
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="pest-control.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
                     <h3>Pest Control</h3>
                 </div>
             </a>
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="pest-control.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
-                    <h3>Pest Control</h3>
+                    <h3>Tour & Travel</h3>
                 </div>
             </a>
-            <a class="card" href="#">
-                <img src="style/images/design.png" alt="" loading="lazy">
+            <a class="card" href="pest-control.html">
+                <img src="style/images/design.png" alt="">
                 <div class="meta">
-                    <h3>Pest Control</h3>
+                    <h3>What do you want</h3>
                 </div>
             </a>
         </div>
     </section>
-    <div class="service-btn">WY CHOOSE US</div>
+
+    </a>
+    </div>
+    </section>
+    <div class="service-btl">WY CHOOSE US</div>
     <section class="safety-section">
         <div class="safety-left">
             <h1>Because we care about your safety..</h1>
@@ -222,11 +229,11 @@
             </div>
         </div>
     </section>
+    <h4 class="service-btl">HOW IT WORKS</h4>
     <section class="how-it-works">
         <!-- Title Top -->
         <div class="how-title">
-            <h4>HOW IT WORKS</h4>
-            <h2>Easiest way to get a service</h2>
+            <h1>! Easiest way to get a service</h1>
         </div>
 
         <!-- Content -->
@@ -271,31 +278,8 @@
             </div>
         </div>
     </section>
-    <!-- customer-stories.html -->
-    <section class="testimonial-section">
-        <h4 class="section-subtitle">SOME HAPPY FACES</h4>
-        <h2 class="section-title">Real Happy Customers, Real Stories</h2>
-
-        <div class="testimonial-container">
-            <!-- Left Side (Text) -->
-            <div class="testimonial-text">
-                <p class="quote">
-                    “ Such service platforms are available in other countries. I’ve personally used those when I was
-                    abroad. I’m very pleased that such a portal is available here in Bangladesh as well. Thank you
-                    Swachhoseba.com ”
-                </p>
-                <h4>- Zabeen Yusuf Nur</h4>
-                <small>IT Consultant, Australia</small>
-            </div>
-
-            <!-- Right Side (Photo/Video Placeholder) -->
-            <div class="testimonial-media">
-                <img src="your-image.jpg" alt="Customer Review" />
-                <!-- Slider Controls -->
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-            </div>
-        </div>
+    </div>
+    </div>
     </section>
 
     <script>
@@ -344,10 +328,128 @@
             imgEl.src = testimonials[index].image;
         }
     </script>
+    <section class="app-download">
+        <div class="app-container">
+            <!-- Left Side: Mobile Preview -->
+            <div class="app-left">
+                <img src="style/images/design.png" alt="App Preview" class="app-image">
+            </div>
+
+            <!-- Right Side: Download Info -->
+            <div class="app-right">
+                <h5>DOWNLOAD OUR APP</h5>
+                <h2>Any Service, Any Time, Anywhere.</h2>
+                <p>Give us your mobile number. You’ll get an SMS with the app download link.</p>
+
+                <!-- Input + Button -->
+                <div class="app-input">
+                    <input type="text" placeholder="Type your mobile number">
+                    <button class="btn-download">Get the app</button>
+                </div>
+
+                <!-- Store Buttons -->
+                <div class="store-btns">
+                    <!-- Google Play -->
+                    <a href="https://play.google.com/store" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                            alt="Get it on Google Play" height="50">
+                    </a>
+
+                    <!-- App Store -->
+                    <a href="https://www.apple.com/app-store/" target="_blank">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="Download on the App Store" height="50">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-support">
+        <div class="contact-container">
+            <!-- Left Content -->
+            <div class="contact-text">
+                <h2>Can’t find your desired service? Let us know 24/7 in 16516.</h2>
+
+                <div class="contact-buttons">
+                    <a href="request-service.html" class="btn primary">Request a Service</a>
+                    <a href="tel:16516" class="btn secondary">
+                        <i class="fa fa-phone"></i> 16516
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Image -->
+            <div class="contact-image">
+                <img src="style/images/service-request-300x286.png" alt="Support Agent">
+            </div>
+        </div>
+    </section>
+
 
 </body>
-<footer>
 
+<footer class="site-footer">
+    <div class="footer-container">
+        <!-- Contact -->
+        <div class="footer-column">
+            <h4>CONTACT</h4>
+            <p>16516 / 88096780016516</p>
+            <p>swachhoshebainfo@gmail.com</p>
+            <p><b>Corporate Address</b><br>
+                M&S Tower, Plot: 2, Road: 11,<br>
+                Block: H, Banani, Dhaka</p>
+            <p><b>TRADE LICENSE NO</b><br>
+                TRAD/DNCC/145647/2022</p>
+        </div>
+
+        <!-- Other Pages -->
+        <div class="footer-column">
+            <h4>OTHER PAGES</h4>
+            <ul>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Help</a></li>
+                <li><a href="#">Terms of use</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Refund & Return Policy</a></li>
+                <li><a href="#">Sitemap</a></li>
+            </ul>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-column">
+            <h4>COMPANY</h4>
+            <ul>
+                <li><a href="#">sManager</a></li>
+                <li><a href="#">sBusiness</a></li>
+                <li><a href="#">sDelivery</a></li>
+                <li><a href="#">sBondhu</a></li>
+            </ul>
+        </div>
+
+        <!-- Download Our App -->
+        <div class="footer-column">
+            <h4>DOWNLOAD OUR APP</h4>
+            <p>Tackle your to-do list wherever you are with our mobile app & make your life easy.</p>
+            <div class="app-badges">
+                <a href="#"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                        alt="App Store" height="45"></a>
+                <a href="#"><img
+                        src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                        alt="Google Play" height="45"></a>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+        <p>Copyright © 2025 SwachhoSheba Limited | All Rights Reserved</p>
+    </div>
 </footer>
 
 </html>
